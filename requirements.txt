@@ -1,0 +1,7 @@
+# Install local Real-ESRGAN package and its dependencies
+-e ./Real-ESRGAN
+
+# Extra dependencies used by root scripts
+rembg
+onnxruntime
+pillow-avif-plugin
